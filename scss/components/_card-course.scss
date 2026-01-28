@@ -1,0 +1,52 @@
+.card-course {
+  background: white;
+  border-radius: $border-radius;
+  box-shadow: $shadow;
+  overflow: hidden;
+  max-width: 320px;
+  margin: 0 auto;
+
+  &__title {
+    font-size: 1.25rem;
+    margin: 1rem 1rem 0.5rem;
+    color: $primary-color;
+    font-weight: 600;
+  }
+
+  &__description {
+    color: #666;
+    padding: 0 1rem 1rem;
+    line-height: 1.5;
+  }
+
+  &__price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: $success-color;
+    padding: 0 1rem 1rem;
+  }
+
+  &__button {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    background: $primary-color;
+    color: white;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    &--success {
+      background: $success-color;
+    }
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+
+  &:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+  }
+}
